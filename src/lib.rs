@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-flatpak-portals: flatpak portals component model.
 //!
 //! Real implementation: portalss, events, validation, deterministic storage.
