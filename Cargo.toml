@@ -8,3 +8,7 @@ description = "SigmaOS flatpak-portals component - backend dispatch"
 [lib]
 name = "flatpak_portals"
 path = "src/lib.rs"
+
+[[bin]]
+name = "SigmaOS-flatpak-portals"
+path = "src/main.rs"
