@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-flatpak-portals — xdg-desktop-portal inventory.
 //!
 //! Parses .portal files ([portal] DBusName/Interfaces/UseIn),

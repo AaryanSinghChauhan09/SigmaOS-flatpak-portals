@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 use flatpak_portals::*;
 
 fn main() {
