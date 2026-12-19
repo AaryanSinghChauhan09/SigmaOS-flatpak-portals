@@ -1,6 +1,6 @@
 ---
 name: sigmaos-flatpak-portals-maintenance
-description: Maintain SigmaOS-flatpak-portals (system): Flatpak Portals
+description: "Maintain SigmaOS-flatpak-portals (system): Flatpak Portals"
 ---
 
 # SigmaOS-flatpak-portals Maintenance & Parity Skill
