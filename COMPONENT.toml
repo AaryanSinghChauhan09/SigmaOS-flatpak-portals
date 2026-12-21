@@ -7,7 +7,7 @@ description = "Flatpak Portals"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["SigmaOS-flatpak-portals", "sigmaos-flatpak-portals"]
 depends_on = []
 
 [maturity]
