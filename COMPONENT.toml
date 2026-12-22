@@ -3,7 +3,7 @@ name = "SigmaOS-flatpak-portals"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Flatpak Portals"
+description = "Xdg-desktop-portal inventory."
 upstream = []
 
 [contract]

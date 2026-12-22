@@ -1,6 +1,6 @@
 # SigmaOS-flatpak-portals
 
-- **Description:** Flatpak Portals
+- **Description:** Xdg-desktop-portal inventory.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~221 non-empty LOC
 - **Tests:** `tests/` present

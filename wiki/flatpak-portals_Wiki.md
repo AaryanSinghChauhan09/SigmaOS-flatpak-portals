@@ -1,6 +1,6 @@
 # SigmaOS-flatpak-portals Component Wiki
 
-Flatpak Portals
+Xdg-desktop-portal inventory.
 
 ## Component contract
 

@@ -1,10 +1,10 @@
 # SigmaOS-flatpak-portals
 
-Flatpak Portals
+Xdg-desktop-portal inventory.
 
 ## Overview
 
-`SigmaOS-flatpak-portals` — Flatpak Portals. It follows the fleet-wide
+`SigmaOS-flatpak-portals` — Xdg-desktop-portal inventory.. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
