@@ -4,7 +4,7 @@ Flatpak Portals
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `SigmaOS-flatpak-portals`, `sigmaos-flatpak-portals`
 - **Maturity:** Implemented
 - **Language:** rust
 
