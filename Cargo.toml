@@ -3,6 +3,7 @@ name = "SigmaOS-flatpak-portals"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-flatpak-portals"
 description = "Xdg-desktop-portal inventory."
 
 [lib]
